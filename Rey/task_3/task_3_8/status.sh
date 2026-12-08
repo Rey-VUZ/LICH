@@ -3,7 +3,7 @@
 echo "Пользователь: $USER"
 echo "Путь: $PWD"
 
-TIME=date +"%H:%M:%S"
+TIME=$(date +"%H:%M:%S")
 
 echo "Текущее время $TIME"
 
